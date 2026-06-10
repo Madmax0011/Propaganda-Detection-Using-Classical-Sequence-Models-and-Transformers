@@ -1,0 +1,5 @@
+error_type,count
+false_positive_or_boundary_error,1733
+missed_gold_span,248
+correct,20
+correct_boundary_wrong_technique,11
